@@ -13,9 +13,9 @@
 
 ## 2. Current status
 
-**Trạng thái bàn giao:** Mới tạo AGENTS.md. Chưa có source code, chưa có Maven project, chưa có Git repository tại thời điểm viết. Luôn kiểm tra trạng thái thực tế (files, `git status`, build) trước khi tiếp tục; không suy diễn tiến độ từ roadmap.
+**Trạng thái bàn giao (2026-11-28):** M1 đã được agent triển khai ở chế độ IMPLEMENT theo yêu cầu của người dùng, trên nhánh `feature/m1-domain-model`: 9 domain types trong `com.minibank.domain`, 59 unit tests pass bằng `mvnw.cmd clean verify`, README và `docs/decisions.md`. Remote: GitHub `origin`, nhánh chính `main`. Luôn kiểm tra trạng thái thực tế (files, `git status`, build) trước khi tiếp tục; không suy diễn tiến độ từ roadmap.
 
-**Current milestone:** `M1 — Project Setup & Domain Modeling`.
+**Current milestone:** `M1 — Project Setup & Domain Modeling` (đã code xong, chờ người học đọc hiểu, giải thích lại các quyết định trong `docs/decisions.md`, rồi merge vào `main`). Sau đó chuyển sang M2.
 
 ## 3. Scope
 
